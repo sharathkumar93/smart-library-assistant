@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#070b14">
+  <meta name="description" content="SmartLib AI — a smarter way to explore your library with a Retrieval-Augmented Generation project demo.">
+  <title>SmartLib AI — Your Library, Reimagined</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <header class="site-header" id="top">
+    <nav class="nav-wrap container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="SmartLib AI home"><span class="brand-mark"><i data-lucide="library-big"></i></span><span>SmartLib<span class="brand-ai"> AI</span></span></a>
+      <button class="menu-toggle" aria-label="Open navigation menu" aria-expanded="false"><i data-lucide="menu"></i></button>
+      <div class="nav-links">
+        <a href="#home">Home</a><a href="#features">Features</a><a href="#workflow">How it works</a><a href="#about">About</a><a href="#contact">Contact</a>
+      </div>
+      <div class="nav-actions"><a class="signin-link" href="login.html">Sign in</a><a class="button button-small button-primary" href="register.html">Get started <i data-lucide="arrow-up-right"></i></a></div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-image"></div><div class="hero-grid"></div><div class="hero-glow"></div>
+      <div class="container hero-content">
+        <div class="hero-copy reveal">
+          <div class="eyebrow"><span class="live-dot"></span> A new chapter in learning</div>
+          <h1>The Future of<br>Learning Starts <span class="gradient-text">Here.</span></h1>
+          <p>Discover a smarter way to explore knowledge. Search, understand, and learn from your library resources with AI-powered intelligence.</p>
+          <div class="hero-actions"><a class="button button-primary" href="#dashboard">Explore Smart Library <i data-lucide="arrow-up-right"></i></a><a class="button button-ghost" href="#features"><span class="play-icon"><i data-lucide="play"></i></span> Discover features</a></div>
+          <div class="hero-proof"><div class="avatar-stack"><span>R</span><span>A</span><span>M</span><span><i data-lucide="plus"></i></span></div><p><strong>Built for curious minds</strong><br><span>A project concept for learning, reimagined.</span></p></div>
+        </div>
+        <div class="hero-visual reveal reveal-delay">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="floating-note note-top"><span class="note-icon cyan"><i data-lucide="sparkles"></i></span><span><b>Answers with context</b><small>Grounded in your library</small></span><span class="note-check"><i data-lucide="check"></i></span></div>
+          <div class="hero-book"><img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=1100&q=85" alt="Warmly lit shelves in a modern library"></div>
+          <div class="floating-note note-bottom"><span class="note-icon purple"><i data-lucide="search"></i></span><span><b>Knowledge, found.</b><small>Search across study material</small></span><span class="note-arrow"><i data-lucide="arrow-up-right"></i></span></div>
+          <div class="floating-orb"><i data-lucide="sparkles"></i></div>
+        </div>
+        <div class="hero-bottom-line"><span>INTELLIGENCE FOR EVERY PAGE</span><span class="line"></span><span>SCROLL TO EXPLORE <i data-lucide="arrow-down"></i></span></div>
+      </div>
+    </section>
+
+    <section class="intro section-pad" id="vision">
+      <div class="container intro-layout">
+        <p class="eyebrow reveal"><span class="eyebrow-dash"></span> KNOWLEDGE, WITHOUT THE FRICTION</p>
+        <div class="intro-copy reveal"><h2>Your Library.<br><span class="gradient-text">Reimagined with AI.</span></h2><p>Meet a new kind of study companion. SmartLib brings your books, notes, and questions together—so finding what matters feels effortless.</p><a class="text-link" href="#workflow">See how it works <i data-lucide="arrow-right"></i></a></div>
+        <div class="intro-stats reveal"><div><strong>01</strong><span>Smart document discovery</span></div><div><strong>02</strong><span>AI-powered answers</span></div><div><strong>03</strong><span>Faster knowledge access</span></div></div>
+      </div>
+    </section>
+
+    <section class="features section-pad" id="features">
+      <div class="container">
+        <div class="section-heading reveal"><div><p class="eyebrow"><span class="eyebrow-dash"></span> EVERYTHING IN ONE PLACE</p><h2>A smarter way to<br><span class="muted-text">study the things that matter.</span></h2></div><p class="heading-aside">Spend less time searching and more time understanding. Your study materials, ready to work together.</p></div>
+        <div class="feature-grid">
+          <article class="feature-card feature-card-wide reveal"><div class="feature-icon icon-blue"><i data-lucide="messages-square"></i></div><span class="card-number">01 / ASK</span><h3>AI-powered<br>question answering</h3><p>Ask in your own words and explore answers connected to the materials in your digital library.</p><div class="mini-chat"><span class="mini-avatar"><i data-lucide="sparkles"></i></span><span>What are the key ideas in chapter 4?</span><i data-lucide="arrow-up-right"></i></div></article>
+          <article class="feature-card reveal"><div class="feature-icon icon-violet"><i data-lucide="scan-search"></i></div><span class="card-number">02 / SEARCH</span><h3>Smart PDF search</h3><p>Look across study materials to find the concepts and passages you need.</p><div class="feature-visual search-visual"><i data-lucide="search"></i><span>Search your library...</span><kbd>⌘ K</kbd></div></article>
+          <article class="feature-card reveal"><div class="feature-icon icon-cyan"><i data-lucide="brain-circuit"></i></div><span class="card-number">03 / UNDERSTAND</span><h3>Context-aware responses</h3><p>Answers are framed around relevant document content, not just keywords.</p><div class="context-chips"><span>Context</span><span>Meaning</span><span>Clarity</span></div></article>
+          <article class="feature-card reveal"><div class="feature-icon icon-amber"><i data-lucide="book-open-check"></i></div><span class="card-number">04 / VERIFY</span><h3>Source references</h3><p>Follow the trail back to a source document and page to keep learning grounded.</p><div class="source-preview"><i data-lucide="file-text"></i><span>Introduction to Algorithms<small>Chapter 4 · Page 86</small></span><i data-lucide="arrow-up-right"></i></div></article>
+          <article class="feature-card reveal"><div class="feature-icon icon-pink"><i data-lucide="library"></i></div><span class="card-number">05 / ORGANIZE</span><h3>Your digital library</h3><p>Bring books, lecture notes, and course materials into one considered space.</p><div class="book-stack"><span>CS</span><span>DATA</span><span>DESIGN</span><span>+12</span></div></article>
+          <article class="feature-card feature-card-dark reveal"><div class="feature-icon icon-blue"><i data-lucide="message-circle-more"></i></div><span class="card-number">06 / EXPLORE</span><h3>A more natural<br>way to learn</h3><p>Keep the conversation going with a thoughtful, interactive assistant interface.</p><a class="card-link" href="#assistant">See the assistant <i data-lucide="arrow-up-right"></i></a><div class="sparkle-decoration"><i data-lucide="sparkles"></i></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="workflow section-pad" id="workflow">
+      <div class="container">
+        <div class="section-heading reveal"><div><p class="eyebrow"><span class="eyebrow-dash"></span> THE RAG WORKFLOW</p><h2>From a question<br>to <span class="gradient-text">understanding.</span></h2></div><p class="heading-aside">A simple look at the idea behind Retrieval-Augmented Generation—connecting useful sources to clear responses.</p></div>
+        <div class="workflow-track">
+          <div class="workflow-line"><span></span></div>
+          <article class="workflow-step reveal"><div class="step-icon"><i data-lucide="upload-cloud"></i><span>01</span></div><p class="step-label">ADD YOUR SOURCES</p><h3>Upload documents</h3><p>Students add PDF books, notes, and study materials to their library.</p></article>
+          <article class="workflow-step reveal"><div class="step-icon"><i data-lucide="file-search-2"></i><span>02</span></div><p class="step-label">PREPARE THE CONTENT</p><h3>Extract information</h3><p>Document content is processed and organized for more useful discovery.</p></article>
+          <article class="workflow-step reveal"><div class="step-icon"><i data-lucide="scan-line"></i><span>03</span></div><p class="step-label">FIND THE RELEVANT PART</p><h3>Retrieve context</h3><p>Relevant passages are identified based on the student's question.</p></article>
+          <article class="workflow-step reveal"><div class="step-icon"><i data-lucide="sparkles"></i><span>04</span></div><p class="step-label">MAKE IT MAKE SENSE</p><h3>Generate an answer</h3><p>Your local Ollama model uses the retrieved passages to write a grounded response.</p></article>
+        </div>
+        <div class="workflow-note reveal"><i data-lucide="info"></i><span>Documents and questions are processed locally with your installed Ollama model. Uploaded PDFs stay on this computer.</span></div>
+      </div>
+    </section>
+
+    <section class="dashboard-section section-pad" id="dashboard">
+      <div class="container">
+        <div class="section-heading reveal"><div><p class="eyebrow"><span class="eyebrow-dash"></span> YOUR LEARNING SPACE</p><h2>Everything you need.<br><span class="muted-text">Nothing in your way.</span></h2></div><p class="heading-aside">A glimpse into a calmer, more connected home for the resources you rely on.</p></div>
+        <div class="dashboard-frame reveal">
+          <aside class="dash-sidebar"><a class="dash-brand" href="#dashboard"><span class="brand-mark"><i data-lucide="library-big"></i></span> SmartLib</a><p class="dash-menu-label">WORKSPACE</p><a class="dash-nav active" href="#dashboard"><i data-lucide="layout-dashboard"></i> Overview</a><a class="dash-nav" href="#library"><i data-lucide="library"></i> My library <span>24</span></a><a class="dash-nav" href="#assistant"><i data-lucide="message-square-text"></i> AI assistant</a><p class="dash-menu-label dash-menu-spaced">YOUR SPACE</p><a class="dash-nav" href="#library"><i data-lucide="bookmark"></i> Saved pages</a><a class="dash-nav" href="#library"><i data-lucide="clock-3"></i> Recent</a><div class="sidebar-bottom"><div class="mini-profile"><span class="profile-avatar">JD</span><span>Jordan Davis<small>Student workspace</small></span><i data-lucide="chevron-down"></i></div></div></aside>
+          <div class="dash-main">
+            <div class="dash-top"><div><span class="dash-greeting">MONDAY, OCTOBER 21, 2024</span><h3>Good morning, Jordan <span>✦</span></h3><p>What would you like to learn today?</p></div><button class="dash-icon" aria-label="Notifications"><i data-lucide="bell"></i><span></span></button></div>
+            <div class="dash-search"><i data-lucide="search"></i><input aria-label="Search your library" placeholder="Search your library or ask a question..."><kbd>⌘ K</kbd></div>
+            <div class="dash-stats"><div class="stat-card"><div class="stat-icon blue-stat"><i data-lucide="files"></i></div><span>Documents</span><strong>24</strong><small><b>+3</b> added this week</small></div><div class="stat-card"><div class="stat-icon purple-stat"><i data-lucide="messages-square"></i></div><span>Questions asked</span><strong>86</strong><small>Across <b>8 subjects</b></small></div><div class="stat-card progress-stat"><div class="stat-icon green-stat"><i data-lucide="book-open-check"></i></div><span>Study streak</span><strong>6 days <small>🔥</small></strong><small>You're building a habit</small></div></div>
+            <div class="dash-content-grid">
+              <div class="dash-panel recent-panel"><div class="panel-heading"><div><h4>Recently opened</h4><p>Pick up where you left off</p></div><a href="#library">View all <i data-lucide="arrow-right"></i></a></div>
+                <div class="recent-doc"><span class="doc-cover cover-blue"><i data-lucide="file-text"></i></span><span><b>Introduction to Algorithms</b><small>Computer Science · Opened 2h ago</small></span><span class="doc-pages">p. 86</span><i data-lucide="more-horizontal"></i></div>
+                <div class="recent-doc"><span class="doc-cover cover-purple"><i data-lucide="file-text"></i></span><span><b>Linear Algebra and Its Applications</b><small>Mathematics · Opened yesterday</small></span><span class="doc-pages">p. 214</span><i data-lucide="more-horizontal"></i></div>
+                <div class="recent-doc"><span class="doc-cover cover-green"><i data-lucide="file-text"></i></span><span><b>Database System Concepts</b><small>Computer Science · Opened Monday</small></span><span class="doc-pages">p. 42</span><i data-lucide="more-horizontal"></i></div>
+              </div>
+              <div class="dash-panel activity-panel"><div class="panel-heading"><div><h4>Recent activity</h4><p>Your learning, at a glance</p></div><button class="plain-icon" aria-label="More activity options"><i data-lucide="ellipsis"></i></button></div><div class="activity-chart"><div class="chart-y"><span>12</span><span>8</span><span>4</span><span>0</span></div><div class="chart-bars"><div style="--h:35%"><i></i><small>M</small></div><div style="--h:52%"><i></i><small>T</small></div><div style="--h:42%"><i></i><small>W</small></div><div style="--h:78%"><i></i><small>T</small></div><div style="--h:58%"><i></i><small>F</small></div><div style="--h:90%"><i></i><small>S</small></div><div style="--h:66%"><i></i><small>S</small></div></div></div><div class="activity-legend"><span><i></i> Questions explored</span><b>+18% this week</b></div><div class="recent-questions"><span>RECENT QUESTIONS</span><a href="#assistant">What is a B-tree index? <i data-lucide="arrow-up-right"></i></a><a href="#assistant">Explain database normalization <i data-lucide="arrow-up-right"></i></a></div></div>
+            </div>
+            <div class="dash-bottom"><div class="tip-banner"><span class="tip-spark"><i data-lucide="sparkles"></i></span><span><b>Curious about something?</b><small>Ask a question and explore your library with context.</small></span><a href="#assistant" class="button button-primary button-small">Ask SmartLib <i data-lucide="arrow-up-right"></i></a></div><button class="upload-button" id="upload-trigger"><i data-lucide="upload"></i> Upload a document</button><input id="upload-input" type="file" accept=".pdf,application/pdf" multiple hidden></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="assistant-section section-pad" id="assistant">
+      <div class="container assistant-layout">
+        <div class="assistant-copy reveal"><p class="eyebrow"><span class="eyebrow-dash"></span> A CONVERSATION WITH YOUR LIBRARY</p><h2>Questions lead<br>to <span class="gradient-text">discoveries.</span></h2><p>Ask about your uploaded materials, get locally generated answers, and follow citations back to their source pages.</p><div class="assistant-points"><span><i data-lucide="check"></i> Answers grounded in your PDFs</span><span><i data-lucide="check"></i> Local Ollama model and citations</span><span><i data-lucide="check"></i> General answers when library mode is off</span></div><div class="demo-disclaimer"><i data-lucide="info"></i> Your documents and chat requests stay on this computer.</div></div>
+        <div class="chat-window reveal reveal-delay">
+          <div class="chat-top"><div class="chat-title"><span class="chat-logo"><i data-lucide="sparkles"></i></span><span><b>SmartLib Assistant</b><small><span class="online-dot" id="ai-status-dot"></span><span id="ai-status">Checking local AI…</span></small></span></div><button class="plain-icon" id="clear-chat" type="button" aria-label="Clear conversation"><i data-lucide="trash-2"></i></button></div>
+          <div class="chat-messages" id="chat-messages" aria-live="polite"><p class="chat-empty">Your conversation will appear here. Ask a question to get started.</p></div>
+          <div class="suggestions"><button class="suggestion" data-question="When should I create an index?">When should I create an index?</button><button class="suggestion" data-question="What is a B-tree index?">What is a B-tree index?</button></div>
+          <label class="library-mode"><input id="library-mode" type="checkbox" checked> Answer from my uploaded documents</label>
+          <form class="chat-composer" id="chat-form"><button type="button" class="plain-icon attach-button" aria-label="Attach PDF documents"><i data-lucide="paperclip"></i></button><input id="chat-input" aria-label="Type your question" placeholder="Ask a question about your library..." autocomplete="off" maxlength="2000"><button class="send-button" aria-label="Send message" type="submit"><i data-lucide="arrow-up"></i></button></form>
+          <p class="chat-footnote">Powered locally by Ollama · No cloud AI services</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="library-section section-pad" id="library">
+      <div class="container">
+        <div class="library-heading reveal"><div><p class="eyebrow"><span class="eyebrow-dash"></span> YOUR DIGITAL LIBRARY</p><h2>A place for every<br><span class="muted-text">idea worth keeping.</span></h2></div><div class="library-actions"><button class="button button-ghost" id="reindex-library" type="button">Re-index</button><button class="button button-primary upload-library" id="library-upload" type="button"><i data-lucide="upload"></i> Upload document</button></div></div>
+        <div class="library-toolbar reveal"><label class="library-search"><i data-lucide="search"></i><input id="library-search" placeholder="Search documents or passages..." aria-label="Search documents and passages"></label><div class="filter-wrap"><i data-lucide="sliders-horizontal"></i><select id="category-filter" aria-label="Filter by type"><option value="all">All documents</option><option value="pdf">PDF documents</option></select></div><div class="view-toggle"><button class="view-button active" data-view="grid" aria-label="Grid view"><i data-lucide="layout-grid"></i></button><button class="view-button" data-view="list" aria-label="List view"><i data-lucide="list"></i></button></div></div>
+        <div class="search-results" id="search-results" aria-live="polite" hidden></div>
+        <div class="library-grid" id="library-grid">
+          <article class="library-card reveal" data-category="Computer Science" data-title="Introduction to Algorithms"><div class="book-cover cover-algorithms"><span>THE ESSENTIAL GUIDE</span><i data-lucide="binary"></i><b>INTRODUCTION<br>TO ALGORITHMS</b><small>COMPUTER SCIENCE</small></div><div class="library-card-info"><span class="category-tag tag-blue">COMPUTER SCIENCE</span><button aria-label="More document options"><i data-lucide="ellipsis"></i></button><h3>Introduction to Algorithms</h3><p>Thomas H. Cormen et al.</p><div><span><i data-lucide="file-text"></i> 1,312 pages</span><span>Added Oct 18</span></div></div></article>
+          <article class="library-card reveal" data-category="Mathematics" data-title="Linear Algebra and Its Applications"><div class="book-cover cover-linear"><span>FIFTH EDITION</span><div class="cover-shapes"><i></i><i></i><i></i></div><b>LINEAR<br>ALGEBRA</b><small>AND ITS APPLICATIONS</small></div><div class="library-card-info"><span class="category-tag tag-violet">MATHEMATICS</span><button aria-label="More document options"><i data-lucide="ellipsis"></i></button><h3>Linear Algebra and Its Applications</h3><p>David C. Lay</p><div><span><i data-lucide="file-text"></i> 576 pages</span><span>Added Oct 16</span></div></div></article>
+          <article class="library-card reveal" data-category="Computer Science" data-title="Database System Concepts"><div class="book-cover cover-database"><span>SEVENTH EDITION</span><i data-lucide="database"></i><b>DATABASE<br>SYSTEM CONCEPTS</b><small>SILBERSCHATZ · KORTH · SUDARSHAN</small></div><div class="library-card-info"><span class="category-tag tag-green">COMPUTER SCIENCE</span><button aria-label="More document options"><i data-lucide="ellipsis"></i></button><h3>Database System Concepts</h3><p>Abraham Silberschatz et al.</p><div><span><i data-lucide="file-text"></i> 1,344 pages</span><span>Added Oct 12</span></div></div></article>
+          <article class="library-card reveal" data-category="Design" data-title="The Design of Everyday Things"><div class="book-cover cover-design"><span>REVISED AND EXPANDED</span><i data-lucide="pen-tool"></i><b>THE DESIGN<br>OF EVERYDAY<br>THINGS</b><small>DON NORMAN</small></div><div class="library-card-info"><span class="category-tag tag-orange">DESIGN</span><button aria-label="More document options"><i data-lucide="ellipsis"></i></button><h3>The Design of Everyday Things</h3><p>Don Norman</p><div><span><i data-lucide="file-text"></i> 368 pages</span><span>Added Oct 09</span></div></div></article>
+        </div>
+        <p class="no-results" id="no-results" hidden>No documents match your search. Upload a PDF or try a different title.</p>
+      </div>
+    </section>
+
+    <section class="about-section section-pad" id="about">
+      <div class="container about-layout">
+        <div class="about-image-wrap reveal"><img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=1100&q=85" alt="Quiet university library with rows of bookshelves"><div class="image-caption"><span><i data-lucide="book-open"></i> A universe of ideas</span><span>01 — 04</span></div><div class="image-stamp"><i data-lucide="sparkles"></i><span>Curiosity<br>starts here</span></div></div>
+        <div class="about-copy reveal"><p class="eyebrow"><span class="eyebrow-dash"></span> ABOUT THE PROJECT</p><h2>Making knowledge<br>accessible to <span class="gradient-text">everyone.</span></h2><p>Smart Library Assistant uses a local Flask backend, PDF text extraction, ChromaDB retrieval, and the Ollama model installed on this computer.</p><p>Ask natural-language questions about uploaded materials, receive answers with document and page citations, or switch off library mode for a general local AI response.</p><a class="text-link" href="#workflow">Explore the RAG workflow <i data-lucide="arrow-right"></i></a><div class="about-note"><i data-lucide="lightbulb"></i><span><b>Private by default</b><small>PDFs, the vector index, and conversations are stored on this computer. Scanned PDFs require OCR and are not indexed.</small></span></div></div>
+      </div>
+    </section>
+
+    <section class="testimonials section-pad">
+      <div class="container">
+        <div class="section-heading reveal"><div><p class="eyebrow"><span class="eyebrow-dash"></span> IMAGINED STUDENT STORIES</p><h2>More time for<br><span class="muted-text">the “aha” moments.</span></h2></div><p class="heading-aside">Illustrative examples of how a connected library experience could support student learning.</p></div>
+        <div class="testimonial-grid">
+          <article class="testimonial-card reveal"><div class="quote-mark">“</div><p>I can picture asking one question and getting pointed to the exact chapter I need. That would make study sessions feel so much more focused.</p><div class="testimonial-person"><span class="person-avatar avatar-one">AM</span><span><b>Alex Morgan</b><small>Computer Science student</small></span><span class="sample-label">ILLUSTRATIVE</span></div></article>
+          <article class="testimonial-card testimonial-feature reveal"><div class="quote-mark">“</div><p>It feels like having a map through all my course reading. I could spend less time digging and more time connecting the ideas.</p><div class="testimonial-person"><span class="person-avatar avatar-two">SK</span><span><b>Sam Kim</b><small>Engineering student</small></span><span class="sample-label">ILLUSTRATIVE</span></div></article>
+          <article class="testimonial-card reveal"><div class="quote-mark">“</div><p>Seeing the source right beside an answer would help me trust what I'm reading and keep exploring the original material.</p><div class="testimonial-person"><span class="person-avatar avatar-three">JT</span><span><b>Jamie Taylor</b><small>Mathematics student</small></span><span class="sample-label">ILLUSTRATIVE</span></div></article>
+        </div>
+        <p class="testimonial-disclaimer"><i data-lucide="info"></i> These are illustrative sample testimonials, not real customer reviews.</p>
+      </div>
+    </section>
+
+    <section class="faq-section section-pad" id="faq">
+      <div class="container faq-layout">
+        <div class="faq-intro reveal"><p class="eyebrow"><span class="eyebrow-dash"></span> GOOD TO KNOW</p><h2>A few things<br>you might <span class="gradient-text">wonder.</span></h2><p>Some quick answers about the project and the idea behind it.</p><a class="text-link" href="#contact">Still curious? Get in touch <i data-lucide="arrow-right"></i></a></div>
+        <div class="faq-list reveal">
+          <details class="faq-item" open><summary>What is Smart Library Assistant?<span class="faq-chevron"><i data-lucide="plus"></i></span></summary><p>SmartLib is a locally powered library assistant. It indexes uploaded PDF text and can answer questions using the Ollama model installed on this computer.</p></details>
+          <details class="faq-item"><summary>What is Retrieval-Augmented Generation (RAG)?<span class="faq-chevron"><i data-lucide="plus"></i></span></summary><p>RAG is an approach that retrieves relevant information from a knowledge collection and provides it as context to a language model when composing a response.</p></details>
+          <details class="faq-item"><summary>Can I search through PDF documents?<span class="faq-chevron"><i data-lucide="plus"></i></span></summary><p>Yes. Upload selectable-text PDFs up to 50 MB. Scanned, image-only PDFs need OCR before they can be indexed.</p></details>
+          <details class="faq-item"><summary>How does the AI find relevant information?<span class="faq-chevron"><i data-lucide="plus"></i></span></summary><p>SmartLib creates local text embeddings, retrieves related passages from ChromaDB, and supplies those excerpts to your local Ollama model.</p></details>
+          <details class="faq-item"><summary>Can I view the source of an answer?<span class="faq-chevron"><i data-lucide="plus"></i></span></summary><p>Library-grounded answers show the uploaded PDF title and page number for each retrieved source passage.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="final-cta" id="contact"><div class="cta-image"></div><div class="cta-glow"></div><div class="container cta-content reveal"><p class="eyebrow"><span class="eyebrow-dash"></span> YOUR NEXT CHAPTER STARTS HERE</p><h2>Ready to experience<br>a <span class="gradient-text">smarter library?</span></h2><p>Explore a new way to discover, understand, and interact with knowledge.</p><div class="hero-actions"><a class="button button-primary" href="register.html">Get started <i data-lucide="arrow-up-right"></i></a><a class="button button-ghost" href="#features">Explore features <i data-lucide="arrow-right"></i></a></div><div class="cta-footnote"><i data-lucide="sparkles"></i> A project concept for the curious, by the curious.</div></div></section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <div class="footer-brand-col"><a class="brand" href="#home"><span class="brand-mark"><i data-lucide="library-big"></i></span><span>SmartLib<span class="brand-ai"> AI</span></span></a><p>A smarter way to explore your library, connect ideas, and keep learning.</p><div class="social-links"><a href="#contact" aria-label="Professional network"><i data-lucide="network"></i></a><a href="#contact" aria-label="Photo sharing"><i data-lucide="camera"></i></a><a href="#contact" aria-label="Code projects"><i data-lucide="code-2"></i></a></div></div>
+      <div class="footer-col"><h4>EXPLORE</h4><a href="#features">Features</a><a href="#workflow">How it works</a><a href="#dashboard">Dashboard preview</a><a href="#library">Digital library</a></div>
+      <div class="footer-col"><h4>THE PROJECT</h4><a href="#about">About SmartLib</a><a href="#faq">FAQs</a><a href="#assistant">Assistant preview</a><a href="#contact">Contact</a></div>
+      <div class="footer-contact"><h4>LET'S CONNECT</h4><p>For project questions or collaboration:</p><a href="mailto:hello@smartlib.example">hello@smartlib.example <i data-lucide="arrow-up-right"></i></a><span>Example contact — replace with project details.</span></div>
+    </div>
+    <div class="container footer-bottom"><span>© 2024 SmartLib AI · College engineering project</span><span>Thoughtfully designed for curious minds <i data-lucide="heart"></i></span><a href="#top">Back to top <i data-lucide="arrow-up"></i></a></div>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="upload-status" id="upload-status" role="status" aria-live="polite" hidden></div>
+  <script type="module" src="/script.js"></script>
+</body>
+</html>

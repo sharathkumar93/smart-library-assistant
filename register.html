@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#080c15">
+  <title>Create Student Account — SmartLib AI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="auth.css"><script src="https://unpkg.com/lucide@latest"></script><script type="module" src="/auth.js"></script>
+</head>
+<body class="auth-page" data-page="register">
+  <header class="auth-topbar"><a class="auth-brand" href="index.html"><span class="auth-brand-mark"><i data-lucide="library-big"></i></span><span>SmartLib<span class="auth-brand-ai"> AI</span></span></a><div class="auth-top-link">Already have an account? <a href="login.html">Sign in</a></div></header>
+  <main class="auth-main auth-main-wide">
+    <section class="auth-card auth-card-wide" aria-labelledby="register-title">
+      <div class="auth-title-row"><div><p class="auth-kicker">MADE FOR YOUR NEXT CHAPTER</p><h1 id="register-title">Create your student account</h1><p class="auth-subtitle">Set up your learning space in just a few steps.</p></div><div class="auth-mark"><i data-lucide="graduation-cap"></i></div></div>
+      <form class="auth-form" id="register-form">
+        <div class="auth-form-grid">
+          <div class="auth-field"><label for="full-name">Full name</label><div class="auth-input-wrap"><i data-lucide="user-round"></i><input class="auth-input" id="full-name" name="fullName" placeholder="Your full name" autocomplete="name" required></div></div>
+          <div class="auth-field"><label for="student-id">Student ID</label><div class="auth-input-wrap"><i data-lucide="id-card"></i><input class="auth-input" id="student-id" name="studentId" placeholder="e.g. STU-2024-001" required></div></div>
+          <div class="auth-field span-two"><label for="college-name">College name</label><div class="auth-input-wrap"><i data-lucide="building-2"></i><input class="auth-input" id="college-name" name="college" placeholder="Your college or university" autocomplete="organization" required></div></div>
+          <div class="auth-field span-two"><label for="register-email">Email address</label><div class="auth-input-wrap"><i data-lucide="mail"></i><input class="auth-input" id="register-email" name="email" type="email" placeholder="you@college.edu" autocomplete="email" required></div></div>
+          <div class="auth-field"><label for="register-password">Password</label><div class="auth-input-wrap"><i data-lucide="lock-keyhole"></i><input class="auth-input password-input" id="register-password" name="password" type="password" placeholder="At least 8 characters" autocomplete="new-password" minlength="8" required><button class="field-trailing" type="button" data-password-toggle="register-password" aria-label="Show password"><i data-lucide="eye"></i></button></div></div>
+          <div class="auth-field"><label for="confirm-password">Confirm password</label><div class="auth-input-wrap"><i data-lucide="lock-keyhole"></i><input class="auth-input password-input" id="confirm-password" name="confirmPassword" type="password" placeholder="Enter it again" autocomplete="new-password" minlength="8" required><button class="field-trailing" type="button" data-password-toggle="confirm-password" aria-label="Show password"><i data-lucide="eye"></i></button></div></div>
+          <div class="auth-field"><label for="department">Department</label><div class="auth-input-wrap"><i data-lucide="panels-top-left"></i><select class="auth-select" id="department" name="department" required><option value="" selected disabled>Select department</option><option>Computer Science</option><option>Information Technology</option><option>Electrical Engineering</option><option>Mechanical Engineering</option><option>Civil Engineering</option><option>Mathematics</option><option>Other</option></select></div></div>
+          <div class="auth-field"><label for="study-year">Year of study</label><div class="auth-input-wrap"><i data-lucide="calendar-days"></i><select class="auth-select" id="study-year" name="year" required><option value="" selected disabled>Select study year</option><option>1st Year</option><option>2nd Year</option><option>3rd Year</option><option>4th Year</option><option>Postgraduate</option></select></div></div>
+        </div>
+        <div class="auth-row-bottom"><label class="auth-check"><input type="checkbox" name="terms" required><span>I agree to the <a href="#demo-terms">Terms and Conditions</a>.</span></label></div>
+        <p class="auth-notice" role="status" aria-live="polite"></p>
+        <button class="auth-submit" type="submit">Create Account <i data-lucide="arrow-right"></i></button>
+      </form>
+      <p class="auth-switch">Already have an account? <a href="login.html">Sign In</a></p>
+      <div class="auth-demo-note" id="demo-terms"><i data-lucide="shield-alert"></i><span>Your account credentials are handled by Supabase Auth. Uploaded PDFs and AI processing remain local to this computer.</span></div>
+    </section>
+  </main>
+  <footer class="auth-footer"><span>© 2024 SmartLib AI · College engineering project</span><span><a href="index.html">Back to SmartLib</a> · Frontend prototype</span></footer>
+</body>
+</html>

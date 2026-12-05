@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#080c15">
+  <title>Sign In — SmartLib AI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="auth.css"><script src="https://unpkg.com/lucide@latest"></script><script type="module" src="/auth.js"></script>
+</head>
+<body class="auth-page" data-page="login">
+  <header class="auth-topbar"><a class="auth-brand" href="index.html"><span class="auth-brand-mark"><i data-lucide="library-big"></i></span><span>SmartLib<span class="auth-brand-ai"> AI</span></span></a><div class="auth-top-link">New to SmartLib? <a href="register.html">Create account</a></div></header>
+  <main class="auth-main">
+    <section class="auth-card" aria-labelledby="login-title">
+      <div class="auth-mark"><i data-lucide="sparkles"></i></div><p class="auth-kicker">YOUR LEARNING SPACE</p>
+      <h1 id="login-title">Welcome Back!</h1><p class="auth-subtitle">Continue your journey of smarter learning.</p>
+      <form class="auth-form" id="login-form">
+        <div class="auth-field"><label for="login-email">Email address</label><div class="auth-input-wrap"><i data-lucide="mail"></i><input class="auth-input" id="login-email" name="email" type="email" placeholder="you@college.edu" autocomplete="email" required></div></div>
+        <div class="auth-field"><label for="login-password">Password</label><div class="auth-input-wrap"><i data-lucide="lock-keyhole"></i><input class="auth-input password-input" id="login-password" name="password" type="password" placeholder="Enter your password" autocomplete="current-password" minlength="8" required><button class="field-trailing" type="button" data-password-toggle="login-password" aria-label="Show password"><i data-lucide="eye"></i></button></div></div>
+        <div class="auth-form-row"><label class="auth-check"><input type="checkbox" name="remember"> Remember me</label><a class="auth-link" href="forgot-password.html">Forgot password?</a></div>
+        <p class="auth-notice" role="status" aria-live="polite"></p>
+        <button class="auth-submit" type="submit">Sign in <i data-lucide="arrow-right"></i></button>
+      </form>
+      <div class="auth-divider">OR CONTINUE WITH</div>
+      <button class="auth-google" type="button"><span class="google-mark">G</span> Continue with Google</button>
+      <p class="auth-switch">Don't have an account? <a href="register.html">Create Account</a></p>
+      <div class="auth-demo-note"><i data-lucide="shield-alert"></i><span>Sign in securely with your SmartLib Supabase account. Your local library documents remain on this computer.</span></div>
+    </section>
+  </main>
+  <footer class="auth-footer"><span>© 2024 SmartLib AI · College engineering project</span><span><a href="index.html">Back to SmartLib</a> · Frontend prototype</span></footer>
+</body>
+</html>

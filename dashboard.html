@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#080c15">
+  <title>Student Dashboard — SmartLib AI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="auth.css"><script src="https://unpkg.com/lucide@latest"></script><script type="module" src="/auth.js"></script>
+</head>
+<body class="student-page" data-page="dashboard">
+  <div class="student-app">
+    <aside class="student-sidebar">
+      <a class="student-brand" href="index.html"><span class="auth-brand-mark"><i data-lucide="library-big"></i></span><span>SmartLib<span class="auth-brand-ai"> AI</span></span></a>
+      <p class="student-nav-label">YOUR WORKSPACE</p>
+      <nav class="student-nav" aria-label="Student workspace"><a class="active" href="dashboard.html"><i data-lucide="layout-dashboard"></i> Dashboard</a><a href="index.html#assistant"><i data-lucide="message-circle-more"></i> AI Assistant</a><a href="index.html#library"><i data-lucide="files"></i> My Documents <span data-document-count>0</span></a><a href="index.html#library"><i data-lucide="search"></i> Library Search</a><a href="#conversations"><i data-lucide="messages-square"></i> Chat History</a></nav>
+      <p class="student-nav-label student-nav-group">ACCOUNT</p>
+      <nav class="student-nav" aria-label="Account navigation"><a href="profile.html"><i data-lucide="user-round"></i> My Profile</a><a href="settings.html"><i data-lucide="settings-2"></i> Settings</a><a href="#" data-demo-logout><i data-lucide="log-out"></i> Logout</a></nav>
+      <div class="student-sidebar-bottom"><div class="student-profile-mini"><span class="student-avatar" data-student-initials>ST</span><span><b data-student-name>Student</b><small data-student-email>student@example.edu</small></span><i data-lucide="chevron-down"></i></div></div>
+    </aside>
+    <main class="student-workspace">
+      <header class="student-topbar"><div><button class="student-menu-toggle" type="button" aria-label="Open dashboard navigation" aria-expanded="false"><i data-lucide="menu"></i></button><div><h1>Dashboard</h1><p>Your learning space, all in one place.</p></div></div><div class="student-actions"><span class="student-date">LOCAL LIBRARY</span><button class="student-icon-button" type="button" aria-label="Notifications"><i data-lucide="bell"></i></button><button class="student-primary" type="button" data-upload-demo><i data-lucide="upload"></i><span>Upload Documents</span></button><input id="student-upload-input" type="file" accept=".pdf,application/pdf" multiple hidden></div></header>
+      <section class="student-welcome"><p class="auth-kicker">YOUR STUDY SPACE</p><h2>Welcome back, Student!</h2><p>Good to see you, <span data-student-name>Student</span>. What would you like to explore today?</p></section>
+      <section class="overview-grid" aria-label="Dashboard overview">
+        <article class="overview-card"><span class="overview-icon"><i data-lucide="files"></i></span><span>Total documents</span><strong data-document-count>0</strong><small>Stored on this computer</small></article>
+        <article class="overview-card"><span class="overview-icon"><i data-lucide="messages-square"></i></span><span>AI conversations</span><strong data-conversation-count>0</strong><small>Saved on this device</small></article>
+        <article class="overview-card"><span class="overview-icon"><i data-lucide="bookmark-check"></i></span><span>Indexed passages</span><strong data-indexed-chunk-count>0</strong></article>
+        <article class="overview-card"><span class="overview-icon"><i data-lucide="cpu"></i></span><span>Local AI model</span><strong data-ai-model>Checking…</strong><small data-ai-status>Connecting to Ollama</small></article>
+      </section>
+      <div class="student-grid">
+        <section class="student-panel" aria-labelledby="recent-documents-title"><div class="student-panel-heading"><div><h2 id="recent-documents-title">Recent documents</h2><p>PDFs in your local library</p></div><a href="index.html#library">View library <i data-lucide="arrow-right"></i></a></div>
+          <div id="dashboard-documents"><p class="auth-small-note">No PDFs uploaded yet. Add a document to start your library.</p></div>
+        </section>
+        <section class="student-panel" id="conversations" aria-labelledby="recent-conversations-title"><div class="student-panel-heading"><div><h2 id="recent-conversations-title">Recent AI conversations</h2><p>Your saved questions on this device</p></div><a href="index.html#assistant">Open assistant <i data-lucide="arrow-right"></i></a></div>
+          <div id="dashboard-conversations"><p class="auth-small-note">No conversations yet. Ask a question in the assistant.</p></div>
+        </section>
+      </div>
+      <section class="quick-assistant"><span class="quick-assistant-icon"><i data-lucide="sparkles"></i></span><span class="quick-assistant-copy"><b>Have a question? Start with your library.</b><small>Ask your local SmartLib assistant about uploaded documents.</small></span><a class="student-primary" href="index.html#assistant">Ask SmartLib <i data-lucide="arrow-up-right"></i></a></section>
+      <p class="auth-small-note">Documents are stored locally and indexed for your SmartLib assistant.</p>
+    </main>
+  </div>
+  <div class="student-toast" role="status" aria-live="polite"></div>
+</body>
+</html>

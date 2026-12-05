@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#080c15">
+  <title>Settings — SmartLib AI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="auth.css"><script src="https://unpkg.com/lucide@latest"></script><script type="module" src="/auth.js"></script>
+</head>
+<body class="student-page" data-page="settings">
+  <div class="student-app">
+    <aside class="student-sidebar">
+      <a class="student-brand" href="index.html"><span class="auth-brand-mark"><i data-lucide="library-big"></i></span><span>SmartLib<span class="auth-brand-ai"> AI</span></span></a>
+      <p class="student-nav-label">YOUR WORKSPACE</p><nav class="student-nav" aria-label="Student workspace"><a href="dashboard.html"><i data-lucide="layout-dashboard"></i> Dashboard</a><a href="index.html#assistant"><i data-lucide="message-circle-more"></i> AI Assistant</a><a href="index.html#library"><i data-lucide="files"></i> My Documents</a><a href="index.html#library"><i data-lucide="search"></i> Library Search</a><a href="dashboard.html#conversations"><i data-lucide="messages-square"></i> Chat History</a></nav>
+      <p class="student-nav-label student-nav-group">ACCOUNT</p><nav class="student-nav" aria-label="Account navigation"><a href="profile.html"><i data-lucide="user-round"></i> My Profile</a><a class="active" href="settings.html"><i data-lucide="settings-2"></i> Settings</a><a href="#" data-demo-logout><i data-lucide="log-out"></i> Logout</a></nav>
+      <div class="student-sidebar-bottom"><div class="student-profile-mini"><span class="student-avatar" data-student-initials>ST</span><span><b data-student-name>Student</b><small data-student-email>student@example.edu</small></span><i data-lucide="chevron-down"></i></div></div>
+    </aside>
+    <main class="student-workspace">
+      <header class="student-topbar"><div><button class="student-menu-toggle" type="button" aria-label="Open dashboard navigation" aria-expanded="false"><i data-lucide="menu"></i></button><div><h1>Settings</h1><p>Personalize your SmartLib experience.</p></div></div><a class="student-primary" href="dashboard.html"><i data-lucide="arrow-left"></i> Dashboard</a></header>
+      <div class="settings-stack">
+        <section class="settings-card"><h2>Account information</h2><p>Update the details associated with your student profile.</p><form class="settings-form" id="account-settings-form"><label>Full name<input name="fullName" autocomplete="name" required></label><label>College email<input name="email" type="email" autocomplete="email" required></label><label class="span-two">College name<input name="college" autocomplete="organization" required></label><button class="student-primary span-two" type="submit"><i data-lucide="save"></i> Save account details</button></form></section>
+        <section class="settings-card"><h2>Change password</h2><p>Set a new password for your Supabase Auth account.</p><form class="settings-form" id="change-password-form"><label>New password<input type="password" name="newPassword" autocomplete="new-password" minlength="8" required></label><label>Confirm new password<input type="password" name="confirmPassword" autocomplete="new-password" minlength="8" required></label><button class="student-secondary span-two" type="submit">Update password</button></form></section>
+        <section class="settings-card"><h2>Preferences</h2><p>Choose how this browser demo behaves.</p><div class="preference-row"><span><b>Learning reminders</b><small>Show study reminder preferences in the demo.</small></span><label class="switch"><input type="checkbox" data-preference="reminders" aria-label="Toggle learning reminders"><span></span></label></div><div class="preference-row"><span><b>Product updates</b><small>Demo preference for SmartLib announcements.</small></span><label class="switch"><input type="checkbox" data-preference="updates" aria-label="Toggle product updates"><span></span></label></div><div class="preference-row"><span><b>Midnight glow theme</b><small>Adjust the workspace background accent.</small></span><label class="switch"><input type="checkbox" data-preference="theme" aria-label="Toggle midnight glow theme"><span></span></label></div></section>
+        <section class="settings-card settings-danger"><div><b>Sign out</b><p>End your SmartLib Supabase session on this browser.</p></div><button class="student-secondary" type="button" data-demo-logout><i data-lucide="log-out"></i> Log out</button></section>
+      </div>
+      <p class="auth-small-note">Account authentication is managed by Supabase. Library PDFs and AI indexing remain local.</p>
+    </main>
+  </div>
+  <div class="student-toast" role="status" aria-live="polite"></div>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#080c15">
+  <title>My Profile — SmartLib AI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="auth.css"><script src="https://unpkg.com/lucide@latest"></script><script type="module" src="/auth.js"></script>
+</head>
+<body class="student-page" data-page="profile">
+  <div class="student-app">
+    <aside class="student-sidebar">
+      <a class="student-brand" href="index.html"><span class="auth-brand-mark"><i data-lucide="library-big"></i></span><span>SmartLib<span class="auth-brand-ai"> AI</span></span></a>
+      <p class="student-nav-label">YOUR WORKSPACE</p><nav class="student-nav" aria-label="Student workspace"><a href="dashboard.html"><i data-lucide="layout-dashboard"></i> Dashboard</a><a href="index.html#assistant"><i data-lucide="message-circle-more"></i> AI Assistant</a><a href="index.html#library"><i data-lucide="files"></i> My Documents</a><a href="index.html#library"><i data-lucide="search"></i> Library Search</a><a href="dashboard.html#conversations"><i data-lucide="messages-square"></i> Chat History</a></nav>
+      <p class="student-nav-label student-nav-group">ACCOUNT</p><nav class="student-nav" aria-label="Account navigation"><a class="active" href="profile.html"><i data-lucide="user-round"></i> My Profile</a><a href="settings.html"><i data-lucide="settings-2"></i> Settings</a><a href="#" data-demo-logout><i data-lucide="log-out"></i> Logout</a></nav>
+      <div class="student-sidebar-bottom"><div class="student-profile-mini"><span class="student-avatar" data-student-initials>ST</span><span><b data-student-name>Student</b><small data-student-email>student@example.edu</small></span><i data-lucide="chevron-down"></i></div></div>
+    </aside>
+    <main class="student-workspace">
+      <header class="student-topbar"><div><button class="student-menu-toggle" type="button" aria-label="Open dashboard navigation" aria-expanded="false"><i data-lucide="menu"></i></button><div><h1>My Profile</h1><p>Manage your student information.</p></div></div><a class="student-primary" href="dashboard.html"><i data-lucide="arrow-left"></i> Dashboard</a></header>
+      <section class="student-panel profile-card">
+        <div class="profile-hero"><span class="profile-photo" data-student-initials>ST</span><span><h2 data-student-name>Student</h2><p data-student-email>student@example.edu</p></span></div>
+        <form id="profile-form">
+          <div class="profile-details">
+            <div class="profile-detail"><label for="profile-name">Full name</label><input id="profile-name" data-profile-value="name" autocomplete="name" required disabled></div>
+            <div class="profile-detail"><label for="profile-id">Student ID</label><input id="profile-id" data-profile-value="studentId" required disabled></div>
+            <div class="profile-detail"><label for="profile-college">College name</label><input id="profile-college" data-profile-value="college" required disabled></div>
+            <div class="profile-detail"><label for="profile-email">College email</label><input id="profile-email" data-profile-value="email" type="email" autocomplete="email" required disabled></div>
+            <div class="profile-detail"><label for="profile-department">Department</label><input id="profile-department" data-profile-value="department" required disabled></div>
+            <div class="profile-detail"><label for="profile-year">Year of study</label><input id="profile-year" data-profile-value="year" required disabled></div>
+          </div>
+          <div class="profile-actions"><button class="student-secondary" id="cancel-profile" type="button" hidden>Cancel</button><button class="student-secondary" id="edit-profile" type="button">Edit Profile</button><button class="student-primary" id="save-profile" type="submit" hidden><i data-lucide="save"></i> Save changes</button></div>
+        </form>
+      </section>
+      <p class="auth-demo-note"><i data-lucide="info"></i><span>Profile details are stored in your Supabase Auth account metadata. They are separate from SmartLib's local document library.</span></p>
+    </main>
+  </div>
+  <div class="student-toast" role="status" aria-live="polite"></div>
+</body>
+</html>
