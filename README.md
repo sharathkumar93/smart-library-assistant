@@ -1,4 +1,4 @@
-# SmartLib AI
+# smart-library-assistant (SmartLib AI)
 
 SmartLib keeps the existing multi-page website and serves it with Vite during development. Supabase Auth handles account sign-in, while uploaded PDFs, the SQLite document catalog, Chroma vector index, and Ollama inference remain local to this computer. The Flask backend binds to `127.0.0.1`, rejects cross-origin API requests, and does not expose Ollama or its API to the network.
 
